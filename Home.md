@@ -1,13 +1,14 @@
-Welcome to the MERNolithic_sql wiki!
+Welcome to **MERNolithic** !
 
-Objective:
-Provide the best boiler plate code for building a production ready app in minutes by just cloning the repo and 
+The goal of MERNolithic is to provide the best boiler plate code for building a production ready app with quick and easy configuration using setup scripts.
 
 
-the following technologies:
+It uses the following technologies to provide common deployment and setup options used by many companies:
 * Frontend Framework: React
 * Server: Express
 * Database: MySQL
 * Engine: Node.js
 * Containerization: Docker, docker-compose
-* 
+* Test-Driven Development: Cypress.io
+* CI/CD: CircleCI
+* Deployment: Heroku
