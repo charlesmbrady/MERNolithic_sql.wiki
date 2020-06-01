@@ -1,4 +1,6 @@
 
+You can easily run tests against your different environments with these commands. After the tests complete, your browser will automatically open with the test results report. If you ran in the local environment, it will also open a fullstack coverage report of your entire project.
+
 **Local** _\*First make sure you run `yarn build`_
 
 > `yarn test:local:test-and-report`
